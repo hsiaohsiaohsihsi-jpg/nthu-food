@@ -152,7 +152,7 @@ a{color:inherit}button,input,select{font:inherit;color:inherit}
 .skt{aspect-ratio:3/4;border-radius:14px;background:var(--gl);border:1px solid var(--line)}
 .tb{position:relative;padding:10px 12px 12px;display:flex;flex-direction:column;gap:3px;border-top:4px solid var(--abg)}
 .tb .tn{font-size:18px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.tb .m{font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb .m{font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tb .m .nw{white-space:nowrap}.tb .m.hr{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-break:strict}
 .tb .m i{font-style:normal;color:var(--afg);font-weight:700}
 .clip:not(.on)>.tile:nth-child(n+5){display:none}
 @media(min-width:760px){.clip:not(.on)>.tile:nth-child(n+5){display:flex}.clip:not(.on)>.tile:nth-child(n+7){display:none}}
@@ -228,7 +228,8 @@ a{color:inherit}button,input,select{font:inherit;color:inherit}
 
 <style>
 #shop{padding:14px 0 30px}
-.sbar{position:sticky;top:10px;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}.sbar .back{margin:0}.pn{display:flex;align-items:center;gap:6px}.pn button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:22px;cursor:pointer;box-shadow:0 2px 10px #0002}.pn span{font-size:13px;color:var(--mute);background:var(--card);border-radius:999px;padding:4px 10px;border:1px solid var(--line);white-space:nowrap}
+.sbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 -16px 12px;padding:8px 16px;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}.sbar .back,.sbar .pn button{box-shadow:none}
+@media(max-width:600px){.sbar .back{height:40px;padding:0 12px}.pn button{width:40px!important;height:40px!important}.pn span{padding:3px 8px}}.sbar .back{margin:0}.pn{display:flex;align-items:center;gap:6px}.pn button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:22px;cursor:pointer;box-shadow:0 2px 10px #0002}.pn span{font-size:13px;color:var(--mute);background:var(--card);border-radius:999px;padding:4px 10px;border:1px solid var(--line);white-space:nowrap}
 .back{box-shadow:0 2px 10px #0002;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-weight:700;cursor:pointer;margin-bottom:14px}
 .sp{display:grid;gap:22px}
 @media(min-width:900px){.sp{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}.gal{position:sticky;top:12px}}
@@ -267,7 +268,7 @@ a{color:inherit}button,input,select{font:inherit;color:inherit}
 .hours tr.t td{font-weight:700;color:var(--gd)}
 .kv{display:grid;grid-template-columns:4em minmax(0,1fr);gap:6px 10px;margin:0;font-size:15px}
 .kv dt{color:var(--mute)}.kv dd{margin:0}
-.acts{display:flex;gap:8px;flex-wrap:wrap}
+.acts{display:flex;gap:8px;flex-wrap:wrap}@media(max-width:600px){.acts>a{flex:1 1 100%;justify-content:center}.acts>button{flex:1;justify-content:center}}
 .acts a,.acts button{height:46px;display:inline-flex;align-items:center;padding:0 18px;border-radius:12px;font-weight:700;text-decoration:none;cursor:pointer;border:1px solid var(--line);background:var(--card)}
 .acts a{background:var(--g);border-color:var(--g);color:#fff}
 .more{margin-top:34px}
@@ -354,7 +355,7 @@ function tile(x,lv=3){
  <span class="badge"><b>★</b> ${x.r??"–"}</span>
  <button class="fav" type="button" data-fav="${x.k}" aria-pressed="${f}" aria-label="${f?"取消收藏":"收藏"} ${esc(clean(x.n))}">${f?"♥":"♡"}</button>
  ${s?`<span class="now${s.c}">${s.t}</span>`:""}${x.imgs.length>1?`<span class="cnt">${x.imgs.length} 張</span>`:""}</div>
- <div class="tb"><h${lv} class="tn"><a class="tl" href="#s-${x.k}" aria-label="${esc(lab)}">${esc(clean(x.n))}</a>${sub(x.n)?`<small class="br">${esc(sub(x.n))}</small>`:""}</h${lv}><span class="m"><i>${esc(x.a)}</i>${x.p?"・"+esc(pl(x.p)):""}${x.t.length?"・"+esc(short(x.t[0])):""}</span><span class="m">${esc(today(x))}</span></div></article>`;
+ <div class="tb"><h${lv} class="tn"><a class="tl" href="#s-${x.k}" aria-label="${esc(lab)}">${esc(clean(x.n))}</a>${sub(x.n)?`<small class="br">${esc(sub(x.n))}</small>`:""}</h${lv}><span class="m"><i>${esc(x.a)}</i>${x.p?"・"+esc(pl(x.p)):""}${x.t.length?"・"+esc(short(x.t[0])):""}</span><span class="m hr">${today(x).replace(/^今天 (?=\d)/,"").split("、").map(t=>`<span class="nw">${esc(t)}</span>`).join("、")}</span></div></article>`;
 }
 const exp={open:false,best:false,fav:false,same:false};
 const CHEV=`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>`;
