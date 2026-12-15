@@ -1,0 +1,11 @@
+#!/bin/sh
+# commit 完自動更新 changelog.json，並補進同一個 commit
+[ -n "$CHANGELOG_HOOK" ] && exit 0
+[ -d "$(git rev-parse --git-dir)/rebase-merge" ] && exit 0
+[ -d "$(git rev-parse --git-dir)/rebase-apply" ] && exit 0
+node tools/changelog.js
+if [ $? -eq 10 ]; then
+  git add changelog.json
+  CHANGELOG_HOOK=1 git commit --amend --no-edit --no-verify -q
+fi
+exit 0
