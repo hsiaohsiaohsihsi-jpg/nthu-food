@@ -354,7 +354,7 @@ function sect(key,l,empty){
  const on=exp[key],xc=[4,6,8].filter(v=>l.length>v).map(v=>" x"+v).join("");
  return `<div class="grid clip${on?" on":""}" id="g-${key}">${l.map(x=>tile(x)).join("")}</div>${xc?`<button type="button" class="xp${xc}" data-xp="${key}" data-n="${l.length}" aria-controls="g-${key}" aria-expanded="${on}"><span>${on?"收起":`看全部 ${l.length} 家`}</span>${CHEV}</button>`:""}`;
 }
-const byR=(a,b)=>(b.r??-1)-(a.r??-1)||(b.imgs.length-a.imgs.length);
+const byR=(a,b)=>(b.r??-1)-(a.r??-1)||(!!a.nb-!!b.nb)||(b.imgs.length-a.imgs.length);
 const TO=["小籠包／包子／煎餃","牛肉麵","拉麵","麵食","日式","咖哩","洋食","東南亞","火鍋","飯類／便當","炸物／小吃","早餐／早午餐"];
 const tk=x=>{const i=TO.findIndex(t=>x.t.includes(t));return i<0?99:i};
 const drawFav=()=>{$("favrow").innerHTML=sect("fav",D.filter(x=>favs.has(x.k)).sort(byR),"")};
@@ -438,7 +438,7 @@ function shopPage(x){curShop=x;const ci=ctx?ctx.ks.indexOf(x.k):-1;
  ${x.o?`<div><span class="st${s.c||" of"}">${s.s}</span>・${esc(today(x))} <span class="est">（依手機時間估算）</span></div>`:""}
  <div class="acts"><a href="${esc(map(x))}" target="_blank" rel="noopener">在 Google 地圖開啟</a><button type="button" data-fav="${x.k}" aria-pressed="${f}">${f?"♥ 已收藏":"♡ 收藏"}</button><button type="button" id="share">分享</button></div>
  <div class="say"><h2>短評</h2>${say.length?say.map(([k,v])=>`<p><b>${k}</b>${esc(v)}</p>`).join(""):`<p class="ph2" style="font-size:16px;color:var(--mute)">這家的短評還沒寫。</p>`}</div>
- <div class="post">${paras.length?paras.map(p=>`<p>${esc(p)}</p>`).join(""):`<p class="ph2">長文心得還沒寫，之後會補上。</p>`}</div>
+ <div class="post">${paras.length?paras.map(p=>`<p>${esc(p)}</p>`).join(""):`<p class="ph2">長文心得還沒寫，之後可能會補上。</p>`}</div>
  <div><h2 style="font-size:22px;color:var(--gd);margin-bottom:6px">營業時間</h2>${hrs}</div>
  <dl class="kv"><dt>地址</dt><dd>${esc(x.ad||"–")}</dd>${note(x)?`<dt>備註</dt><dd>${esc(note(x))}</dd>`:""}</dl>
  </div></div>
