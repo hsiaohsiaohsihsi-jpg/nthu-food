@@ -344,7 +344,9 @@ function stat(x,now){const i=openInfo(x,now);if(!i)return null;
 }
 const rng=r=>r.length&&r[0][0]===0&&r[0][1]===1440?"24 小時":r.length?r.map(([a,b])=>fmt(a)+"–"+fmt(b)).join("、"):"休息";
 const today=x=>!x.o?"營業時間未知":(t=>t==="休息"?"今天休息":t==="24 小時"?"24 小時營業":"今天 "+t)(rng(x.o[dayIx(new Date())]));
-const ph=(x,cls="")=>x.imgs.length?`<div class="car ${cls}">${x.imgs.map((s,i)=>`<img ${i&&cls!=="g"?"data-src":"src"}="${esc(s)}" alt="${esc((x.cap&&x.cap[s])||clean(x.n)+" 照片 "+(i+1))}" loading="lazy">`).join("")}</div>`:`<span class="ch" aria-hidden="true">${esc(clean(x.n).slice(0,1))}</span>`;
+const sm=s=>s.replace(/^img\/(.+)\.(jpe?g|png)$/i,"img/s/$1.webp");
+const fb=s=>` onerror="this.onerror=null;this.src='${esc(s)}'"`;
+const ph=(x,cls="")=>x.imgs.length?`<div class="car ${cls}">${x.imgs.map((s,i)=>`<img ${i&&cls!=="g"?"data-src":"src"}="${esc(cls==="g"?s:sm(s))}"${cls==="g"?"":fb(s)} decoding="async" alt="${esc((x.cap&&x.cap[s])||clean(x.n)+" 照片 "+(i+1))}" loading="lazy">`).join("")}</div>`:`<span class="ch" aria-hidden="true">${esc(clean(x.n).slice(0,1))}</span>`;
 function tile(x,lv=3){
  const s=stat(x),o=s?s.c!=="":null,f=favs.has(x.k);
  const lab=[clean(x.n),x.r!=null?x.r+" 星":"還沒評分",x.a,x.p&&pl(x.p),s&&s.s,today(x)].filter(Boolean).join("，");
@@ -437,7 +439,7 @@ function shopPage(x){curShop=x;const ci=ctx?ctx.ks.indexOf(x.k):-1;
  $("shopin").innerHTML=`<div class="sbar"><button type="button" class="back" id="back">← 回列表</button>${ci>=0?`<div class="pn"><button type="button" data-step="-1" aria-label="上一家">‹</button><span>${esc(ctx.name)} ${ci+1} / ${ctx.ks.length}</span><button type="button" data-step="1" aria-label="下一家">›</button></div>`:""}</div>
  <div class="sp ${ac(x.a)}">
  <div><div class="gal">${ph(x,"g")}${x.imgs.length>1?`<button class="gnav p" type="button" data-g="-1" aria-label="上一張">‹</button><button class="gnav n" type="button" data-g="1" aria-label="下一張">›</button><span class="gc" id="gc">1 / ${x.imgs.length}</span>`:""}${capOf(x,0)?`<span class="gcap" id="gcap">${esc(capOf(x,0))}</span>`:`<span class="gcap" id="gcap" hidden></span>`}</div>
- ${x.imgs.length>1?`<div class="thumbs">${x.imgs.map((s,i)=>`<button type="button" data-ti="${i}" aria-current="${i===0}" aria-label="第 ${i+1} 張${capOf(x,i)?"："+esc(capOf(x,i)):""}"><img src="${esc(s)}" alt=""></button>`).join("")}</div>`:""}</div>
+ ${x.imgs.length>1?`<div class="thumbs">${x.imgs.map((s,i)=>`<button type="button" data-ti="${i}" aria-current="${i===0}" aria-label="第 ${i+1} 張${capOf(x,i)?"："+esc(capOf(x,i)):""}"><img src="${esc(sm(s))}"${fb(s)} alt="" loading="lazy" decoding="async"></button>`).join("")}</div>`:""}</div>
  <div class="info">
  <h1>${esc(clean(x.n))}</h1>${sub(x.n)?`<div class="br1">${esc(sub(x.n))}</div>`:""}
  <div class="rate" aria-label="${x.r} 星">${x.r!=null?"★".repeat(x.r)+"☆".repeat(5-x.r):""}<small>${x.r!=null?x.r+" / 5":"還沒評分"}</small></div>
