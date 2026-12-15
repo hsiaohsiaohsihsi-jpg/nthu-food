@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黃宇吃東西</title>
+<meta name="description" content="清大周邊美食筆記：學餐、清夜、水源街到新竹市區，150 家店的星等、照片、營業時間和真心短評，還能抽籤決定今天吃什麼。">
+<meta property="og:title" content="黃宇吃東西">
+<meta property="og:description" content="清大周邊美食筆記：150 家店的星等、照片、營業時間和真心短評，還能抽籤決定今天吃什麼。">
+<meta property="og:type" content="website">
+<meta name="claude:search" content="黃宇吃東西是清大周邊美食筆記網站，收錄學餐、清夜、水源街到新竹市區一百多家店的星等、照片、地址和營業時間。可以抽籤決定今天吃什麼、看現在有開的店、5 星精選，也能搜尋、篩選、收藏，或點進每家店的頁面看照片和心得。抹茶綠配米白，手寫筆記字搭配外送 App 般的方格卡片，依區域上色。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(_){}</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f4ea,#12170f);--card:light-dark(#ffffff,#1b2217);--ink:light-dark(#243020,#e9eedf);--mute:light-dark(#5f6b58,#a5b199);--line:light-dark(#e3e0d2,#2c3726);--g:#54712f;--gd:light-dark(#46622a,#b9d68f);--gl:light-dark(#e6edd6,#26321e);--ac:#e2683a;--act:light-dark(#b94a20,#ff9a6e);--hand:"LXGW WenKai TC","Noto Sans TC",serif;--sans:"Noto Sans TC",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+.ar0{--abg:light-dark(#FAEEDA,#4a3610);--afg:light-dark(#854F0B,#FAC775)}
+.ar1{--abg:light-dark(#E6EDD6,#26321e);--afg:light-dark(#46622A,#C0DD97)}
+.ar2{--abg:light-dark(#E1F5EE,#0b3a30);--afg:light-dark(#0F6E56,#9FE1CB)}
+.ar3{--abg:light-dark(#E6F1FB,#0f2f52);--afg:light-dark(#185FA5,#B5D4F4)}
+.ar4{--abg:light-dark(#FAECE7,#4a2214);--afg:light-dark(#993C1D,#F5C4B3)}
+.ar5{--abg:light-dark(#EEEDFE,#2a2560);--afg:light-dark(#534AB7,#CECBF6)}
+.ar6{--abg:light-dark(#FBEAF0,#4b1f30);--afg:light-dark(#993556,#F4C0D1)}
+.ar7{--abg:light-dark(#F7EBC4,#45380c);--afg:light-dark(#7A5A05,#F2D27A)}
+.ar9{--abg:light-dark(#EEF2DC,#2c3418);--afg:light-dark(#5a6b1e,#D3E2A0)}
+.ar8{--abg:light-dark(#F4E8F6,#3b1c42);--afg:light-dark(#7A3784,#E8C6EE)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;line-height:1.15;font-family:var(--hand);font-weight:700}
+a{color:inherit}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.qw :focus-visible,.dw :focus-visible,.chip:focus-visible,.tabs a:focus-visible,.xp:focus-visible,.acts :focus-visible,.back:focus-visible,.pn button:focus-visible,.slip :focus-visible,.err :focus-visible,.qpill :focus-visible,.clr:focus-visible{position:relative;z-index:3}
+.fav:focus-visible,.gnav:focus-visible{z-index:3;outline-offset:-3px}
+.frow .chip:focus-visible,.jump a:focus-visible,.thumbs button:focus-visible,.bar nav a:focus-visible{outline-offset:-3px}
+.bar :focus-visible,.qw :focus-visible,.dw :focus-visible{outline-color:#fffdf6}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+#totop{position:fixed;right:16px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:30;width:48px;height:48px;border-radius:50%;border:0;background:var(--g);color:#fff;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 3px 12px #0004;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .2s,transform .2s}
+#totop.on{opacity:1;transform:none;pointer-events:auto}
+#fdraw{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;width:56px;height:56px;border-radius:50%;border:0;background:var(--ac);color:#fff;font-family:var(--hand);font-size:24px;font-weight:700;line-height:1;cursor:pointer;box-shadow:0 3px 12px #0004;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .2s,transform .2s}
+#fdraw.on{opacity:1;transform:none;pointer-events:auto}
+#fdraw.on+#totop{right:84px}
+.skip{position:absolute;left:8px;top:-80px;z-index:50;background:#fffdf6;color:#243020;padding:10px 14px;border-radius:10px;font-weight:700;text-decoration:none}
+.skip:focus{top:8px}
+.nodata #open,.nodata #best,.nodata #fav-sec,.nodata #all{display:none}
+#totop:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+</style>
+</head>
+<body>
+<a class="skip" href="#all">跳到店家列表</a>
+
+<style>
+.bar{background:var(--g);color:#fff;position:relative;z-index:6}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
+.logo{font-family:var(--hand);font-weight:700;font-size:22px;text-decoration:none}
+.bar nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.bar nav a{text-decoration:none;font-size:14px;padding:8px 10px;border-radius:8px;white-space:nowrap;color:#eef4e2}
+.bar nav a:hover{background:#ffffff22}
+#theme{flex:0 0 auto;width:36px;height:36px;border-radius:50%;border:1px solid #ffffff55;background:transparent;color:#fff;display:grid;place-items:center;cursor:pointer;padding:0}
+#theme:hover{background:#ffffff22}#theme .su{display:none}.dk #theme .su{display:block}.dk #theme .mo{display:none}
+@media(max-width:600px){.bar .logo{display:none}.bar .wrap{justify-content:space-between;height:48px;gap:4px}.bar nav{gap:0}.bar nav a{font-size:14px;padding:8px 7px}#theme{width:32px;height:32px}}
+.hero{background:var(--g);color:#fff;padding:18px 0 30px}
+.hero h1{font-size:clamp(40px,9vw,64px)}
+.hero p{margin:8px 0 18px;color:#e4edd5;max-width:600px;text-wrap:balance}
+.err{margin-top:12px;padding:12px 14px;border-radius:14px;background:var(--card);color:var(--ink);display:flex;gap:10px 14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.err p{margin:0}
+.err button{height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--g);background:var(--g);color:#fff;font-weight:700;cursor:pointer}
+.hero .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px}
+.qw{display:flex}.qw input{border-radius:14px 0 0 14px!important}
+#qbtn{flex:none;width:66px;height:54px;border:0;border-radius:0 14px 14px 0;background:#2f4a17;color:#fff;cursor:pointer;display:grid;place-items:center}#qbtn:hover{background:#3b5c1d}
+.dw{display:flex;gap:2px}.dw .draw{flex:1;border-radius:14px 0 0 14px}
+#fbtn{flex:none;height:54px;padding:0 14px;border-radius:0 14px 14px 0;white-space:nowrap;border:0;background:#fffdf6;color:#33461f;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:6px}
+#fbtn:disabled{cursor:progress;opacity:.75}#fbtn[aria-expanded=true]{background:#2f4a17;color:#fff}
+#fbtn b{background:#b94a20;color:#fff;border-radius:999px;font-size:12px;min-width:20px;height:20px;display:grid;place-items:center;padding:0 5px}
+#fpanel{margin-top:10px;background:var(--card);color:var(--ink);border-radius:14px;padding:12px 14px;box-shadow:0 6px 24px #0003}
+#fpanel .frow{flex-wrap:wrap;overflow:visible}#fpanel .fact{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px;flex-wrap:wrap}
+#fpanel .fact button{height:42px;border-radius:10px;padding:0 16px;font-weight:700;cursor:pointer;border:1px solid var(--line);background:var(--card)}
+#fpanel .fact .go{background:var(--g);border-color:var(--g);color:#fff}
+@media(max-width:600px){.hero .row{grid-template-columns:1fr}}
+.hero input{height:54px;border:0;border-radius:14px;padding:0 16px;font-size:16px;background:#fffdf6;color:#243020;width:100%}
+.draw{height:54px;border:0;border-radius:14px;padding:0 16px;background:var(--ac);color:#fff;font-family:var(--hand);font-size:22px;white-space:nowrap;font-weight:700;cursor:pointer}
+.draw:hover{filter:brightness(1.06)}
+.draw:disabled{cursor:progress;filter:saturate(.55)}
+@media(max-width:380px){.draw{font-size:20px;padding:0 12px}}
+
+#lot{margin-top:16px}
+#lot:empty{display:none}
+.slip{background:#fffdf6;color:#243020;border-radius:14px;padding:16px 18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;align-items:center;border:2px dashed #c9b98a}
+.slip .k{font-size:13px;color:#5f6b58}
+.slip .nm{font-family:var(--hand);font-size:clamp(26px,6vw,36px);font-weight:700;line-height:1.2}
+.slip .btns{display:flex;gap:8px;flex-wrap:wrap}
+.slip button{height:44px;border-radius:10px;padding:0 14px;cursor:pointer;border:1px solid #cfd8bd;background:#fff;color:#243020;font-weight:700}
+.slip .btns a{height:44px;display:inline-flex;align-items:center;border-radius:10px;padding:0 16px;border:1px solid var(--g);background:var(--g);color:#fff;font-weight:700;text-decoration:none}
+.slip button.pool{height:auto;min-height:32px;margin-top:2px;padding:0;border:0;border-radius:0;background:none;color:#5f6b58;font-size:13px;font-weight:500;text-align:left;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.slip{grid-template-columns:1fr}}
+.loglink{font-weight:700;color:var(--gd);text-decoration:none;white-space:nowrap}.loglink:hover{text-decoration:underline}
+#log .lh{font-size:clamp(30px,7vw,44px);color:var(--gd);margin:6px 0 4px}#log .lsub{color:var(--mute);margin-bottom:22px}
+.le{border-left:3px solid var(--gl);padding:2px 0 2px 16px;margin-bottom:26px}.le h2{font-size:20px;color:var(--gd);margin-bottom:8px}
+.le ul{margin:0;padding-left:20px;display:grid;gap:6px;line-height:1.7}.le a{color:var(--gd);font-weight:700}
+</style>
+<div class="bar"><div class="wrap"><a class="logo" href="#top">黃宇吃東西</a>
+<nav aria-label="頁面區塊"><a href="#open">現在有開</a><a href="#best">5 星精選</a><a href="#fav-sec">我的收藏</a><a href="#all">全部店家</a><a href="https://www.google.com/maps/d/viewer?mid=1koVQGzpzgbRwN0OdIj0ArF9-9rwyFB4" target="_blank" rel="noopener">地圖 ↗</a></nav><button type="button" id="theme" aria-label="切換深色模式"><svg class="mo" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><svg class="su" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button></div></div>
+<main id="main">
+<div id="home">
+<section class="hero" id="top"><div class="wrap">
+<h1>黃宇吃東西</h1>
+<p>清大周邊的吃貨筆記：學餐、清夜、水源街到新竹市區，一家一家吃出來的星等和真心話。</p>
+<div class="row">
+<div class="qw"><input id="q" type="search" enterkeyhint="search" placeholder="搜店名、菜名或地址，例如：布丁、牛肉麵、建功路" aria-label="搜尋店家"><button type="button" id="qbtn" aria-label="搜尋"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button></div>
+<div class="dw"><button class="draw" id="draw" type="button" disabled>載入中…</button><button type="button" id="fbtn" disabled aria-expanded="false" aria-controls="fpanel">抽籤條件<b id="fcnt" hidden></b></button></div>
+</div>
+<div id="fpanel" hidden></div>
+<div id="lot"></div>
+<p id="sr" class="vh" aria-live="polite"></p>
+</div></section>
+
+<style>
+.sec{padding:28px 0 6px}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px;flex-wrap:wrap}
+.sh h2{font-size:30px;color:var(--gd)}
+.sh span{font-size:14px;color:var(--mute)}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer}
+.tile:hover{border-color:var(--afg)}
+.ph{position:relative;aspect-ratio:4/3;background:var(--abg);overflow:hidden}
+.ph .ch{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--hand);font-size:clamp(40px,9vw,56px);font-weight:700;color:var(--afg);opacity:.6}
+.car{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.car img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start;display:block}
+.off .ph .ch,.off .ph img{filter:grayscale(1);opacity:.5}
+.badge{position:absolute;top:8px;left:8px;background:#fffdf6;color:#243020;border-radius:8px;padding:1px 8px;font-weight:700;font-size:14px}
+.badge b{color:var(--ac)}
+.fav{position:absolute;top:2px;right:2px;width:44px;height:44px;border-radius:50%;border:0;background:#fffdf6cc;color:#b94a20;font-size:20px;cursor:pointer;display:grid;place-items:center}
+.now{position:absolute;bottom:8px;left:8px;font-size:12px;font-weight:700;border-radius:6px;padding:1px 7px;background:#fffdf6;color:#5f6b58}
+.now.on{background:var(--g);color:#fff}
+.now.soon{background:#b94a20;color:#fff}
+.cnt{position:absolute;bottom:8px;right:8px;font-size:12px;font-weight:700;border-radius:6px;padding:1px 7px;background:#000a;color:#fff}
+.tl{color:inherit;text-decoration:none}
+.tl::after{content:"";position:absolute;inset:0}
+.tl:focus-visible{outline:none}
+.tile:has(.tl:focus-visible){outline:3px solid var(--ac);outline-offset:2px}
+.skt{aspect-ratio:3/4;border-radius:14px;background:var(--gl);border:1px solid var(--line)}
+.tb{position:relative;padding:10px 12px 12px;display:flex;flex-direction:column;gap:3px;border-top:4px solid var(--abg)}
+.tb .tn{font-size:18px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tb .m{font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb .m i{font-style:normal;color:var(--afg);font-weight:700}
+.clip:not(.on)>.tile:nth-child(n+5){display:none}
+@media(min-width:760px){.clip:not(.on)>.tile:nth-child(n+5){display:flex}.clip:not(.on)>.tile:nth-child(n+7){display:none}}
+@media(min-width:1100px){.clip:not(.on)>.tile:nth-child(n+7){display:flex}.clip:not(.on)>.tile:nth-child(n+9){display:none}}
+.xp{display:none;align-items:center;justify-content:center;gap:6px;width:100%;max-width:420px;height:46px;margin:12px auto 0;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--gd);font-weight:700;cursor:pointer}
+.xp:hover{border-color:var(--g)}
+.xp svg{flex:none;transition:transform .2s ease-out}
+.xp[aria-expanded=true] svg{transform:rotate(180deg)}
+.xp.x4{display:flex}
+@media(min-width:760px){.xp.x4:not(.x6){display:none}}
+@media(min-width:1100px){.xp.x6:not(.x8){display:none}}
+.nil{color:var(--mute);font-size:14px;padding:18px;border:1px dashed var(--line);border-radius:14px;text-align:center}
+</style>
+<section class="sec" id="open"><div class="wrap">
+<div class="sh"><h2>現在有開</h2><span id="openmeta"></span></div>
+<div id="openrow"><div class="grid" aria-hidden="true"><div class="skt"></div><div class="skt"></div><div class="skt"></div><div class="skt"></div></div></div>
+</div></section>
+<section class="sec" id="best"><div class="wrap">
+<div class="sh"><h2>5 星精選</h2></div>
+<div id="bestrow"><div class="grid" aria-hidden="true"><div class="skt"></div><div class="skt"></div><div class="skt"></div><div class="skt"></div></div></div>
+</div></section>
+<section class="sec" id="new"><div class="wrap">
+<div class="sh"><h2>最近新增</h2><a href="#log" class="loglink">看更新紀錄 →</a></div>
+<div id="newrow"></div>
+</div></section>
+<section class="sec" id="fav-sec"><div class="wrap">
+<div class="sh"><h2>我的收藏</h2><span>點卡片右上角的愛心收藏，只存在這台裝置</span></div>
+<div id="favrow"></div>
+</div></section>
+
+<style>
+.tabs{display:flex;gap:6px;margin:4px 0 12px}
+.tabs a{text-decoration:none;font-weight:700;padding:0 16px;height:42px;display:flex;align-items:center;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--mute)}
+.tabs a[aria-current=page]{background:var(--g);border-color:var(--g);color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute);margin:0 0 10px}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;background:var(--abg);border:1px solid var(--afg);margin-right:5px;vertical-align:-1px}
+.frow{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;align-items:center;padding:3px 0}
+.frow::-webkit-scrollbar{display:none}
+.frow .lb{flex:none;font-size:13px;color:var(--mute);width:2.6em}
+.chip{flex:none;height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:14px}
+.chip[aria-pressed=true]{background:var(--gd);border-color:var(--gd);color:var(--bg)}
+.meta{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin:10px 0 14px;font-size:14px;color:var(--mute)}
+.meta select{height:38px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:0 8px;font-size:14px}
+.meta .r{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#fx .frow{flex-wrap:wrap;overflow:visible}
+#fmore b{background:#b94a20;color:#fff;border-radius:999px;font-size:12px;min-width:20px;height:20px;display:inline-grid;place-items:center;padding:0 5px;margin-left:4px}
+.chip svg{vertical-align:-2px;margin-left:2px}
+.act .chip{background:var(--gl);border-color:var(--gd);color:var(--gd);font-weight:700}
+.qpill{display:inline-flex;align-items:center;gap:6px;margin:0 0 12px;padding:4px 4px 4px 14px;border-radius:999px;background:var(--gl);color:var(--gd);font-weight:700;font-size:14px}
+.qpill button{width:36px;height:36px;border-radius:50%;border:0;background:var(--card);color:var(--gd);display:grid;place-items:center;cursor:pointer}
+.arx{--abg:var(--line);--afg:var(--mute)}
+.est{font-size:13px;color:var(--mute);font-weight:400}
+.clr{border:0;background:none;color:var(--act);font-weight:700;cursor:pointer;min-height:38px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1100px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.area{margin-bottom:30px}
+.ah{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:12px;padding:10px 14px;border-radius:12px;background:var(--abg)}
+.ah h3{font-size:28px;color:var(--afg)}
+.ah p{margin:0;font-size:14px;color:var(--ink);flex:1 1 240px}
+.ah b{font-size:14px;color:var(--afg)}
+.jump{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-bottom:18px}
+.jump a{flex:none;text-decoration:none;font-size:14px;padding:6px 12px;border-radius:999px;background:var(--abg);color:var(--afg);font-weight:700}
+</style>
+<section class="sec" id="all"><div class="wrap">
+<div class="sh"><h2>全部店家</h2><span id="cnt"></span></div>
+<nav class="tabs" aria-label="瀏覽方式"><a href="#all" id="t-find">快速找</a><a href="#browse" id="t-browse">分區逛</a></nav>
+<div class="legend" id="legend"></div>
+<div id="filters"></div>
+<div id="out"></div>
+</div></section>
+</div>
+
+<style>
+#shop{padding:14px 0 30px}
+.sbar{position:sticky;top:10px;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}.sbar .back{margin:0}.pn{display:flex;align-items:center;gap:6px}.pn button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:22px;cursor:pointer;box-shadow:0 2px 10px #0002}.pn span{font-size:13px;color:var(--mute);background:var(--card);border-radius:999px;padding:4px 10px;border:1px solid var(--line);white-space:nowrap}
+.back{box-shadow:0 2px 10px #0002;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-weight:700;cursor:pointer;margin-bottom:14px}
+.sp{display:grid;gap:22px}
+@media(min-width:900px){.sp{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}.gal{position:sticky;top:12px}}
+.gal{position:relative;border-radius:18px;overflow:hidden;background:var(--abg);aspect-ratio:4/3}
+.gal .car img{object-fit:cover}
+.gal .ch{font-size:clamp(70px,18vw,140px)}
+.gnav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:#fffdf6dd;color:#243020;font-size:22px;cursor:pointer}
+.gnav.p{left:10px}.gnav.n{right:10px}
+.gcap{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 90px);background:#000a;color:#fff;border-radius:8px;padding:3px 10px;font-size:14px;font-weight:700;line-height:1.35;pointer-events:none}
+.gc{position:absolute;bottom:10px;right:12px;background:#000a;color:#fff;border-radius:8px;padding:2px 9px;font-size:13px;font-weight:700}
+.thumbs{display:flex;gap:8px;margin-top:10px;overflow-x:auto}
+.thumbs button{flex:none;width:72px;height:54px;border-radius:8px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;background:var(--gl)}
+.thumbs button[aria-current=true]{border-color:var(--ac)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.info{display:grid;gap:14px}
+.info h1{font-size:clamp(34px,7vw,48px)}
+.tb .tn .br{display:block;font-family:var(--sans);font-size:12px;font-weight:500;color:var(--mute);margin-top:1px}
+.br1{margin-top:-6px;font-size:15px;color:var(--mute)}
+.rate{font-size:22px;color:var(--ac);letter-spacing:2px}
+.rate small{font-size:15px;color:var(--mute);letter-spacing:0;margin-left:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;padding:3px 10px;border-radius:7px;background:var(--gl);color:var(--gd)}
+.tags .a{background:var(--abg);color:var(--afg);font-weight:700}
+.st{font-weight:700}.st.on{color:var(--gd)}.st.of,.st.soon{color:var(--act)}
+.fnote{margin:8px 0 0;font-size:13px;color:var(--mute)}
+.say{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;gap:8px}
+.say h2{font-size:22px;color:var(--gd)}
+.say p{margin:0;font-family:var(--hand);font-size:19px;line-height:1.6}
+.say p b{font-family:"Noto Sans TC",sans-serif;font-size:13px;color:var(--mute);display:block;font-weight:500}
+.post{font-size:17px;line-height:1.85}
+.post p{margin:0 0 1em}
+.post .ph2{color:var(--mute);font-size:15px}
+.hours{width:100%;border-collapse:collapse;font-size:15px}
+.hours td{padding:6px 0;border-bottom:1px solid var(--line)}
+.hours td:first-child{width:6.5em;color:var(--mute);white-space:nowrap}
+.hours tr.t td{font-weight:700;color:var(--gd)}
+.kv{display:grid;grid-template-columns:4em minmax(0,1fr);gap:6px 10px;margin:0;font-size:15px}
+.kv dt{color:var(--mute)}.kv dd{margin:0}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.acts a,.acts button{height:46px;display:inline-flex;align-items:center;padding:0 18px;border-radius:12px;font-weight:700;text-decoration:none;cursor:pointer;border:1px solid var(--line);background:var(--card)}
+.acts a{background:var(--g);border-color:var(--g);color:#fff}
+.more{margin-top:34px}
+.more h2{font-size:26px;color:var(--gd);margin-bottom:12px}
+footer{margin-top:30px;background:var(--g);color:#e4edd5;padding:24px 0;font-size:14px}
+footer b{color:#fff;font-family:var(--hand);font-size:18px}
+</style>
+<section id="shop" hidden><div class="wrap" id="shopin"></div></section>
+<section id="log" hidden><div class="wrap" id="login"></div></section>
+</main>
+
+<footer><div class="wrap">
+<p><b>黃宇吃東西</b>　<a href="#log">更新紀錄</a>。星等是我自己吃過的感受，不代表任何官方評價。</p>
+<p>有想推薦的店、發現營業時間錯了或店收掉了，IG 私訊我：<a href="https://www.instagram.com/hsi.huang.54/" target="_blank" rel="noopener">@hsi.huang.54</a></p>
+<p>想一次看所有店的位置：<a href="https://www.google.com/maps/d/viewer?mid=1koVQGzpzgbRwN0OdIj0ArF9-9rwyFB4" target="_blank" rel="noopener">黃宇吃東西 Google 地圖</a>，圖釘顏色就是星等。</p>
+<p>營業時間整理自 Google 地圖，「現在有開」依你手機的時間估算，店家可能臨時調整或店休，出發前再確認比較保險。</p>
+</div></footer>
+
+<script>
+function showErr(){document.body.classList.add("nodata");const dr=document.getElementById("draw");dr.textContent="資料沒載到";if(document.getElementById("err"))return;
+ document.querySelector("#top .wrap").insertAdjacentHTML("beforeend",`<div class="err" id="err" role="alert"><p>店家資料沒載到，可能是網路不穩。</p><button type="button" id="retry">再試一次</button></div>`);
+ document.getElementById("retry").onclick=()=>{document.getElementById("err").remove();document.body.classList.remove("nodata");dr.textContent="載入中…";load()}}
+function load(){
+fetch("shops.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(J=>{
+const D=Array.isArray(J)?J:(J.shops||[]),AJ=Array.isArray(J)?[]:(J.areas||[]);
+const AREAS=AJ.filter(a=>a&&a.n).map(a=>[a.n,a.d||""]);
+const AR=[...AREAS,...[...new Set(D.map(x=>x.a))].filter(a=>a&&!AREAS.some(z=>z[0]===a)).map(a=>[a,""])];
+const AN=AR.map(z=>z[0]).filter(a=>D.some(x=>x.a===a));
+const SCENE=["早餐／早午餐","宵夜（開到 23:00 以後）","24 小時","系上聚餐"];
+const TYPE=["麵食","飯類／便當","牛肉麵","拉麵","日式","咖哩","洋食","東南亞","火鍋","小籠包／包子／煎餃","炸物／小吃","速食","素食"];
+const W="一二三四五六日";
+const BYK=new Map(D.map(x=>[x.k,x]));
+const PR={"$":"120 內","$$":"120–240","$$$":"240–400","$$$$":"400+"};
+const pl=p=>p&&PR[p]?p+" "+PR[p]:"";
+const st={q:"",price:new Set(),scene:new Set(),type:new Set(),area:new Set(),min:0,sort:"r",open:false,fav:false};
+let favs=new Set();
+try{favs=new Set(JSON.parse(localStorage.getItem("hy-fav2")||"[]"));const s=JSON.parse(localStorage.getItem("hy-set")||"{}");if(s.sort)st.sort=s.sort}catch(e){}
+const saveFav=()=>{try{localStorage.setItem("hy-fav2",JSON.stringify([...favs]))}catch(e){}};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const short=t=>t.replace(/（.*?）/,"");
+const clean=n=>n.replace(/（.*?）/g,"").trim();
+const sub=n=>(n.match(/（(.*?)）/)||[])[1]||"";
+const ai=a=>{const i=AR.findIndex(z=>z[0]===a);return i<0?AR.length:i};
+const ACM=Object.fromEntries(AJ.filter(a=>a&&a.n&&Number.isInteger(a.c)).map(a=>[a.n,a.c%10]));
+const ac=a=>"ar"+(a in ACM?ACM[a]:ai(a)%10);
+const CAMPUS=[["風雲樓","國立清華大學 風雲樓","ChIJ37UXmYk3aDQRoMmwvsNhKjY"],["水木","國立清華大學 水木餐廳","ChIJWdjyGww2aDQRNevyzv4kuXg"],["小吃部","國立清華大學 小吃部","ChIJ5zwU9As2aDQR-mrTEokhMa4"]];
+const map=x=>{const G="https://www.google.com/maps/search/?api=1&query=";
+ if(x.a==="清大學餐"){const c=CAMPUS.find(z=>(x.ad||"").includes(z[0]))||CAMPUS[2];return G+encodeURIComponent(c[1])+"&query_place_id="+c[2]}
+ return G+encodeURIComponent(clean(x.n)+" "+x.ad.replace(/（.*?）/g,""))};
+const fmt=m=>{if(m!==1440)m%=1440;return String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0")};
+const dayIx=d=>(d.getDay()+6)%7;
+function openInfo(x,now=new Date()){
+ if(!x.o)return null;
+ const d=dayIx(now),m=now.getHours()*60+now.getMinutes();
+ let end=null;
+ for(const [a,b] of x.o[d])if(m>=a&&m<b)end=b;
+ if(end==null)for(const [a,b] of x.o[(d+6)%7])if(b>1440&&m+1440<b)end=b-1440;
+ if(end==null)return {open:false};
+ if(end>=1440){const nx=x.o[(d+1)%7].find(([a])=>a===0);if(nx){if(nx[1]>=1440)return {open:true,left:Infinity};end=1440+nx[1]}}
+ return {open:true,left:end-m,end};
+}
+const wake=c=>{if(c)c.querySelectorAll("img[data-src]").forEach(i=>{i.src=i.dataset.src;i.removeAttribute("data-src")})};
+function isOpen(x,now){const i=openInfo(x,now);return i?i.open:null}
+function nextOpen(x,now=new Date()){if(!x.o)return "";const d=dayIx(now),m=now.getHours()*60+now.getMinutes();
+ for(let i=0;i<8;i++){const r=x.o[(d+i)%7].map(z=>z[0]).filter(a=>i||a>m).sort((a,b)=>a-b);if(r.length)return (i===0?"":i===1?"明天 ":"週"+W[(d+i)%7]+" ")+fmt(r[0])+" 開"}
+ return ""}
+const note=x=>x.o&&x.h?[...new Set([...(x.h.match(/（[^）\d]*）/g)||[]).map(s=>s.slice(1,-1)),...x.h.split("；").slice(1).filter(g=>/暫停|不定|每月|暑假|國定|IG|FB/.test(g))])].join("；"):"";
+function stat(x,now){const i=openInfo(x,now);if(!i)return null;
+ if(!i.open){const n=nextOpen(x,now);return {c:"",t:n||"休息中",s:"休息中"+(n?"，"+n:"")}}
+ if(i.left===Infinity)return {c:" on",t:"24 小時",s:"營業中"};
+ const e=fmt(i.end);
+ return i.left<=30?{c:" soon",t:"快打烊 "+e,s:"快打烊，"+e+" 關"}:{c:" on",t:"營業到 "+e,s:"營業中，到 "+e};
+}
+const rng=r=>r.length&&r[0][0]===0&&r[0][1]===1440?"24 小時":r.length?r.map(([a,b])=>fmt(a)+"–"+fmt(b)).join("、"):"休息";
+const today=x=>!x.o?"營業時間未知":(t=>t==="休息"?"今天休息":t==="24 小時"?"24 小時營業":"今天 "+t)(rng(x.o[dayIx(new Date())]));
+const ph=(x,cls="")=>x.imgs.length?`<div class="car ${cls}">${x.imgs.map((s,i)=>`<img ${i&&cls!=="g"?"data-src":"src"}="${esc(s)}" alt="${esc((x.cap&&x.cap[s])||clean(x.n)+" 照片 "+(i+1))}" loading="lazy">`).join("")}</div>`:`<span class="ch" aria-hidden="true">${esc(clean(x.n).slice(0,1))}</span>`;
+function tile(x,lv=3){
+ const s=stat(x),o=s?s.c!=="":null,f=favs.has(x.k);
+ const lab=[clean(x.n),x.r!=null?x.r+" 星":"還沒評分",x.a,x.p&&pl(x.p),s&&s.s,today(x)].filter(Boolean).join("，");
+ return `<article class="tile ${ac(x.a)}${o===false?" off":""}" data-k="${x.k}"><div class="ph">${ph(x)}
+ <span class="badge"><b>★</b> ${x.r??"–"}</span>
+ <button class="fav" type="button" data-fav="${x.k}" aria-pressed="${f}" aria-label="${f?"取消收藏":"收藏"} ${esc(clean(x.n))}">${f?"♥":"♡"}</button>
+ ${s?`<span class="now${s.c}">${s.t}</span>`:""}${x.imgs.length>1?`<span class="cnt">${x.imgs.length} 張</span>`:""}</div>
+ <div class="tb"><h${lv} class="tn"><a class="tl" href="#s-${x.k}" aria-label="${esc(lab)}">${esc(clean(x.n))}</a>${sub(x.n)?`<small class="br">${esc(sub(x.n))}</small>`:""}</h${lv}><span class="m"><i>${esc(x.a)}</i>${x.p?"・"+esc(pl(x.p)):""}${x.t.length?"・"+esc(short(x.t[0])):""}</span><span class="m">${esc(today(x))}</span></div></article>`;
+}
+const exp={open:false,best:false,fav:false,same:false};
+const CHEV=`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>`;
+function sect(key,l,empty){
+ if(!l.length)return empty?`<p class="nil">${empty}</p>`:"";
+ const on=exp[key],xc=[4,6,8].filter(v=>l.length>v).map(v=>" x"+v).join("");
+ return `<div class="grid clip${on?" on":""}" id="g-${key}">${l.map(x=>tile(x)).join("")}</div>${xc?`<button type="button" class="xp${xc}" data-xp="${key}" data-n="${l.length}" aria-controls="g-${key}" aria-expanded="${on}"><span>${on?"收起":`看全部 ${l.length} 家`}</span>${CHEV}</button>`:""}`;
+}
+const byR=(a,b)=>(b.r??-1)-(a.r??-1)||(b.imgs.length-a.imgs.length);
+const TO=["小籠包／包子／煎餃","牛肉麵","拉麵","麵食","日式","咖哩","洋食","東南亞","火鍋","飯類／便當","炸物／小吃","早餐／早午餐"];
+const tk=x=>{const i=TO.findIndex(t=>x.t.includes(t));return i<0?99:i};
+const drawFav=()=>{$("favrow").innerHTML=sect("fav",D.filter(x=>favs.has(x.k)).sort(byR),"")};
+function drawTop(){
+ const now=new Date(),open=D.filter(x=>isOpen(x,now)).sort(byR);
+ $("openmeta").textContent=`週${W[dayIx(now)]} ${fmt(now.getHours()*60+now.getMinutes())}，${open.length} 家營業中（依手機時間估算）`;
+ $("openrow").innerHTML=sect("open",open,"這個時間好像都關了，去 7-ELEVEN 吧。");
+ $("bestrow").innerHTML=sect("best",D.filter(x=>x.r===5&&!x.nb).sort((a,b)=>(a.bo??999)-(b.bo??999)||tk(a)-tk(b)||byR(a,b)),"還沒有 5 星的店。");
+ $("newrow").innerHTML=sect("new",[...D].sort((a,b)=>b.k-a.k).slice(0,8),"");
+ drawFav();
+}
+$("legend").innerHTML=AN.map(a=>`<span class="${ac(a)}">${esc(a)}</span>`).join("")+`<span class="arx">休息中會變灰</span>`;
+const chips=(g,list,set,lab)=>`<div class="frow" role="group" aria-label="${lab}"><span class="lb">${lab}</span>${list.map(v=>`<button type="button" class="chip" data-g="${g}" data-v="${esc(v)}" aria-pressed="${set.has(v)}">${esc(short(v))}</button>`).join("")}</div>`;
+let tab="find",fx=false;
+const XS=`<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>`;
+const dst={price:new Set(),scene:new Set(),type:new Set(),area:new Set(),min:3,open:true,fav:false};
+function dmatch(x){if(dst.min&&!(x.r>=dst.min||(dst.min===3&&x.r==null)))return false;if(dst.open){const i=openInfo(x);if(!i||!i.open||i.left<=20)return false}if(dst.fav&&!favs.has(x.k))return false;if(dst.price.size&&!dst.price.has(x.p))return false;if(dst.scene.size&&![...dst.scene].some(t=>x.t.includes(t)))return false;if(dst.type.size&&![...dst.type].some(t=>x.t.includes(t)))return false;if(dst.area.size&&!dst.area.has(x.a))return false;return true}
+const dchips=(g,list,lab)=>`<div class="frow" role="group" aria-label="${lab}"><span class="lb">${lab}</span>${list.map(v=>`<button type="button" class="chip" data-dg="${g}" data-dv="${esc(v)}" aria-pressed="${dst[g].has(v)}">${esc(short(v))}</button>`).join("")}</div>`;
+function drawPanel(){const n=dst.price.size+dst.scene.size+dst.type.size+dst.area.size+(dst.min!==3?1:0)+(dst.fav?1:0)+(dst.open?0:1);$("fcnt").hidden=!n;$("fcnt").textContent=n;
+ if($("fpanel").hidden)return;
+ $("fpanel").innerHTML=`<div class="frow"><span class="lb">快選</span><button type="button" class="chip" data-dt="open" aria-pressed="${dst.open}">現在有開</button><button type="button" class="chip" data-dt="fav" aria-pressed="${dst.fav}">我的收藏</button></div>`+
+ `<div class="frow" role="group" aria-label="價位"><span class="lb">價位</span>${Object.keys(PR).map(v=>`<button type="button" class="chip" data-dg="price" data-dv="${v}" aria-pressed="${dst.price.has(v)}">${v} ${PR[v]}</button>`).join("")}</div>`+
+ dchips("scene",SCENE,"情境")+dchips("type",TYPE,"類型")+dchips("area",AN,"區域")+
+ `<div class="frow" role="group" aria-label="星等"><span class="lb">星等</span><button type="button" class="chip" data-dmin="3" aria-pressed="${dst.min===3}">3 星以上</button><button type="button" class="chip" data-dmin="4" aria-pressed="${dst.min===4}">4 星以上</button><button type="button" class="chip" data-dmin="5" aria-pressed="${dst.min===5}">5 星</button></div>`+
+ (dst.open?`<p class="fnote">快打烊（20 分鐘內關門）的店不會抽到。</p>`:"")+
+ `<div class="fact"><button type="button" id="fclr">清除條件</button><button type="button" class="go" id="fgo">從 ${D.filter(dmatch).length} 家裡抽一支</button></div>`}
+function drawFilters(){
+ const b=tab==="browse";
+ const act=[...[...st.price].map(v=>["price",v,v+" "+PR[v]]),...["scene","type"].flatMap(g=>[...st[g]].map(v=>[g,v,short(v)])),...(b?[]:[...st.area].map(v=>["area",v,v])),...(st.min?[["min",st.min,st.min===5?"5 星":st.min+" 星以上"]]:[])];
+ $("filters").innerHTML=`<div class="frow"><span class="lb">快選</span><button type="button" class="chip" data-t="open" aria-pressed="${st.open}">現在有開</button><button type="button" class="chip" data-t="fav" aria-pressed="${st.fav}">我的收藏</button><button type="button" class="chip" id="fmore" aria-expanded="${fx}" aria-controls="fx">${fx?"收起條件":"更多條件"}${act.length?`<b>${act.length}</b>`:""}</button></div>`+
+ (!fx&&act.length?`<div class="frow act" role="group" aria-label="目前的條件">${act.map(([g,v,t])=>`<button type="button" class="chip" data-rm="${g}" data-rv="${esc(v)}" aria-label="移除條件 ${esc(t)}">${esc(t)}${XS}</button>`).join("")}</div>`:"")+
+ `<div id="fx"${fx?"":" hidden"}>`+
+ `<div class="frow" role="group" aria-label="價位"><span class="lb">價位</span>${Object.keys(PR).map(v=>`<button type="button" class="chip" data-g="price" data-v="${v}" aria-pressed="${st.price.has(v)}">${v} ${PR[v]}</button>`).join("")}</div>`+chips("scene",SCENE,st.scene,"情境")+chips("type",TYPE,st.type,"類型")+(b?"":chips("area",AN,st.area,"區域"))+
+ `<div class="frow" role="group" aria-label="星等"><span class="lb">星等</span><button type="button" class="chip" data-min="3" aria-pressed="${st.min===3}">3 星以上</button><button type="button" class="chip" data-min="4" aria-pressed="${st.min===4}">4 星以上</button><button type="button" class="chip" data-min="5" aria-pressed="${st.min===5}">5 星</button></div>`+
+ `</div><div class="meta"><span>點卡片看照片、心得和地圖</span><span class="r">${b?"":`<label>排序 <select id="sort"><option value="r">星等高到低</option><option value="p">便宜到貴</option><option value="a">依區域</option><option value="n">店名</option></select></label>`}<button type="button" class="clr" id="clr">清除條件</button></span></div>`;
+ if($("sort"))$("sort").value=st.sort;
+}
+function match(x){
+ if(st.min&&!(x.r>=st.min))return false;
+ if(st.open&&!isOpen(x))return false;
+ if(st.fav&&!favs.has(x.k))return false;
+ if(st.price.size&&!st.price.has(x.p))return false;
+ if(st.scene.size&&![...st.scene].some(t=>x.t.includes(t)))return false;
+ if(st.type.size&&![...st.type].some(t=>x.t.includes(t)))return false;
+ if(st.area.size&&tab!=="browse"&&!st.area.has(x.a))return false;
+ if(st.q){const q=st.q.toLowerCase();if(![x.n,x.ad,x.g,x.b,x.f,x.a,x.post,x.t.join(" ")].join(" ").toLowerCase().includes(q))return false}
+ return true;
+}
+function render(){
+ const l=D.filter(match);
+ $("cnt").textContent=`符合 ${l.length} 家`;
+ const fon=st.price.size||st.scene.size||st.type.size||(st.area.size&&tab!=="browse")||st.min||st.open||st.fav;
+ const none=`<p class="nil">${st.q?`沒有符合「${esc(st.q)}」的店${fon?"，試試清除條件。":"，換個關鍵字試試。"}`:"沒有符合的店，試試清除條件。"}</p>`;
+ const qp=st.q?`<div class="qpill"><span>「${esc(st.q)}」符合 ${l.length} 家</span><button type="button" id="clrq" aria-label="清除搜尋">${XS}</button></div>`:"";
+ if(tab==="browse"){
+  const gs=AR.map(([a,d])=>[a,d,l.filter(x=>x.a===a).sort(byR)]).filter(g=>g[2].length);
+  $("out").innerHTML=qp+(gs.length?`<nav class="jump" aria-label="跳到區域">${gs.map(([a,,g])=>`<a class="${ac(a)}" href="#browse" data-jump="${ai(a)}">${esc(a)} ${g.length}</a>`).join("")}</nav>`+gs.map(([a,d,g])=>{const rs=g.filter(x=>x.r!=null),av=rs.length?(rs.reduce((s,x)=>s+x.r,0)/rs.length).toFixed(1):"–";return `<div class="area" id="area-${ai(a)}"><div class="ah ${ac(a)}"><h3>${esc(a)}</h3>${d?`<p>${esc(d)}</p>`:""}<b>${g.length} 家・平均 ${av} 星</b></div><div class="grid">${g.map(x=>tile(x,4)).join("")}</div></div>`}).join(""):none);
+ }else{
+  const s=[...l];
+  if(st.sort==="r")s.sort((a,b)=>byR(a,b)||ai(a.a)-ai(b.a));else if(st.sort==="p")s.sort((a,b)=>((a.p||"$$$$$").length-(b.p||"$$$$$").length)||byR(a,b));else if(st.sort==="a")s.sort((a,b)=>ai(a.a)-ai(b.a)||byR(a,b));else s.sort((a,b)=>clean(a.n).localeCompare(clean(b.n),"zh-Hant"));
+  $("out").innerHTML=qp+(s.length?`<div class="grid">${s.map(x=>tile(x)).join("")}</div>`:none);
+ }
+}
+function setTab(t){tab=t;$("t-find").setAttribute("aria-current",t==="find"?"page":"false");$("t-browse").setAttribute("aria-current",t==="browse"?"page":"false");drawFilters();render()}
+const capOf=(x,i)=>(x.cap&&x.cap[x.imgs[i]])||"";
+let curShop=null;
+function shopPage(x){curShop=x;const ci=ctx?ctx.ks.indexOf(x.k):-1;
+ const s=stat(x),f=favs.has(x.k),di=dayIx(new Date());
+ const say=[x.g&&["推薦",x.g],x.b&&["雷點",x.b],x.f&&["適合",x.f]].filter(Boolean);
+ const paras=(x.post||"").split(/\n\s*\n/).map(s=>s.trim()).filter(Boolean);
+ const hrs=x.o?`<table class="hours"><tbody>${x.o.map((r,i)=>`<tr${i===di?' class="t"':""}><td>週${W[i]}${i===di?"・今天":""}</td><td>${esc(rng(r))}</td></tr>`).join("")}</tbody></table>`:`<p>${esc(x.h||"營業時間未知")}</p>`;
+ const same=D.filter(y=>y.a===x.a&&y.k!==x.k).sort(byR);
+ $("shopin").innerHTML=`<div class="sbar"><button type="button" class="back" id="back">← 回列表</button>${ci>=0?`<div class="pn"><button type="button" data-step="-1" aria-label="上一家">‹</button><span>${esc(ctx.name)} ${ci+1} / ${ctx.ks.length}</span><button type="button" data-step="1" aria-label="下一家">›</button></div>`:""}</div>
+ <div class="sp ${ac(x.a)}">
+ <div><div class="gal">${ph(x,"g")}${x.imgs.length>1?`<button class="gnav p" type="button" data-g="-1" aria-label="上一張">‹</button><button class="gnav n" type="button" data-g="1" aria-label="下一張">›</button><span class="gc" id="gc">1 / ${x.imgs.length}</span>`:""}${capOf(x,0)?`<span class="gcap" id="gcap">${esc(capOf(x,0))}</span>`:`<span class="gcap" id="gcap" hidden></span>`}</div>
+ ${x.imgs.length>1?`<div class="thumbs">${x.imgs.map((s,i)=>`<button type="button" data-ti="${i}" aria-current="${i===0}" aria-label="第 ${i+1} 張${capOf(x,i)?"："+esc(capOf(x,i)):""}"><img src="${esc(s)}" alt=""></button>`).join("")}</div>`:""}</div>
+ <div class="info">
+ <h1>${esc(clean(x.n))}</h1>${sub(x.n)?`<div class="br1">${esc(sub(x.n))}</div>`:""}
+ <div class="rate" aria-label="${x.r} 星">${x.r!=null?"★".repeat(x.r)+"☆".repeat(5-x.r):""}<small>${x.r!=null?x.r+" / 5":"還沒評分"}</small></div>
+ <div class="tags"><span class="a">${esc(x.a)}</span>${x.t.map(t=>`<span>${esc(short(t))}</span>`).join("")}${x.p?`<span>${esc(pl(x.p))}</span>`:""}</div>
+ ${x.o?`<div><span class="st${s.c||" of"}">${s.s}</span>・${esc(today(x))} <span class="est">（依手機時間估算）</span></div>`:""}
+ <div class="acts"><a href="${esc(map(x))}" target="_blank" rel="noopener">在 Google 地圖開啟</a><button type="button" data-fav="${x.k}" aria-pressed="${f}">${f?"♥ 已收藏":"♡ 收藏"}</button><button type="button" id="share">分享</button></div>
+ <div class="say"><h2>短評</h2>${say.length?say.map(([k,v])=>`<p><b>${k}</b>${esc(v)}</p>`).join(""):`<p class="ph2" style="font-size:16px;color:var(--mute)">這家的短評還沒寫。</p>`}</div>
+ <div class="post">${paras.length?paras.map(p=>`<p>${esc(p)}</p>`).join(""):`<p class="ph2">長文心得還沒寫，之後會補上。</p>`}</div>
+ <div><h2 style="font-size:22px;color:var(--gd);margin-bottom:6px">營業時間</h2>${hrs}</div>
+ <dl class="kv"><dt>地址</dt><dd>${esc(x.ad||"–")}</dd>${note(x)?`<dt>備註</dt><dd>${esc(note(x))}</dd>`:""}</dl>
+ </div></div>
+ ${same.length?`<div class="more"><h2>${esc(x.a)}還有</h2>${sect("same",same,"")}</div>`:""}`;
+}
+let lastY=0,fromHome=false,navJump=false;
+const secEl=h=>/^#(top|open|best|new|fav-sec|all|browse)$/.test(h)?$(h==="#browse"?"all":h.slice(1)):null;
+function fdt(){$("fdraw").classList.toggle("on",scrollY>600&&$("shop").hidden&&$("log").hidden)}
+let LOG=null,wasLog=false;
+async function logPage(){
+ const el=$("login");el.innerHTML=`<div class="sbar"><button type="button" class="back" id="back">← 回列表</button></div><h1 class="lh">更新紀錄</h1><p class="lsub">新增了哪些店、改了什麼，都記在這裡。</p><div id="logbody"><p class="nil">載入中…</p></div>`;
+ try{if(!LOG){const r=await fetch("changelog.json",{cache:"no-cache"});if(!r.ok)throw 0;LOG=await r.json()}
+  const lk=t=>esc(t).replace(/\[\[(\d+)\]\]/g,(_,k)=>BYK.has(+k)?`<a href="#s-${k}">${esc(clean(BYK.get(+k).n))}</a>`:"");
+  $("logbody").innerHTML=LOG.map(e=>`<article class="le"><h2>${esc(e.d.replace(/^(\d+)-0?(\d+)-0?(\d+)$/,"$1/$2/$3"))}</h2><ul>${e.items.map(t=>`<li>${lk(t)}</li>`).join("")}</ul></article>`).join("");
+ }catch(_){$("logbody").innerHTML=`<p class="nil">更新紀錄沒載到，重新整理再試一次。</p>`}
+}
+function route(){
+ const h=location.hash,m=h.match(/^#s-(\d+)$/);
+ if(h==="#log"){
+  if(!$("home").hidden){lastY=scrollY;fromHome=true}
+  $("home").hidden=true;$("shop").hidden=true;$("shopin").innerHTML="";$("log").hidden=false;logPage();scrollTo(0,0);document.title="更新紀錄・黃宇吃東西";fdt();return;
+ }
+ if(!$("log").hidden)wasLog=true;$("log").hidden=true;
+ if(m&&BYK.has(+m[1])){
+  if(!$("home").hidden){lastY=scrollY;fromHome=true}
+  $("home").hidden=true;$("log").hidden=true;$("login").innerHTML="";$("shop").hidden=false;shopPage(BYK.get(+m[1]));scrollTo(0,0);document.title=clean(BYK.get(+m[1]).n)+"・黃宇吃東西";fdt();return;
+ }
+ const wasShop=!$("shop").hidden||wasLog;wasLog=false;
+ $("shop").hidden=true;$("home").hidden=false;document.title="黃宇吃東西";
+ if(h==="#browse")setTab("browse");else if(h==="#all")setTab("find");
+ if(wasShop){drawTop();render();const j=navJump&&secEl(h);requestAnimationFrame(()=>{j?j.scrollIntoView():scrollTo(0,lastY)})}
+ navJump=false;fdt();
+}
+const go=k=>{location.hash="s-"+k};
+let ctx=null;
+const CTXN={openrow:"現在有開",bestrow:"5 星精選",newrow:"最近新增",favrow:"我的收藏"};
+function openTile(t){const box=t.closest("#openrow,#bestrow,#newrow,#favrow,#out,.more");
+ if(box&&box.classList.contains("more")&&curShop){ctx={ks:D.filter(y=>y.a===curShop.a).sort(byR).map(y=>y.k),name:curShop.a}}
+ else if(box){const nm=CTXN[box.id]||(box.id==="out"?(tab==="browse"?"分區逛":"全部店家"):(box.querySelector("h2")?.textContent||""));ctx={ks:[...box.querySelectorAll(".tile")].map(e=>+e.dataset.k),name:nm}}else ctx=null;
+ go(t.dataset.k)}
+function step(d){if(!ctx||!curShop)return false;const n=ctx.ks.length,i=ctx.ks.indexOf(curShop.k);if(i<0||n<2)return false;location.replace("#s-"+ctx.ks[(i+d+n)%n]);return true}
+function keepFocus(box,fn){
+ const a=document.activeElement,inn=box.contains(a)&&a.matches("[data-fav]");
+ const vis=()=>[...box.querySelectorAll("[data-fav]")].filter(b=>b.offsetParent);
+ let k,i;if(inn){k=a.dataset.fav;i=vis().indexOf(a)}
+ fn();
+ if(!inn)return;
+ const t=box.querySelector(`[data-fav="${k}"]`),v=vis();
+ const to=(t&&t.offsetParent?t:null)||v[Math.min(i,v.length-1)];
+ if(to)to.focus();else{const h=box.closest("section").querySelector("h2");h.tabIndex=-1;h.focus()}
+}
+function toggleFav(k){const on=!favs.has(k);on?favs.add(k):favs.delete(k);saveFav();const nm=clean(BYK.get(k).n);
+ document.querySelectorAll(`[data-fav="${k}"]`).forEach(b=>{b.setAttribute("aria-pressed",on);if(b.classList.contains("fav")){b.textContent=on?"♥":"♡";b.setAttribute("aria-label",(on?"取消收藏 ":"收藏 ")+nm)}else b.textContent=on?"♥ 已收藏":"♡ 收藏"});
+ keepFocus($("favrow"),drawFav);if(st.fav)keepFocus($("out"),render);drawPanel();
+ $("sr").textContent=(on?"已收藏 ":"已取消收藏 ")+nm;
+}
+function galTo(i){const c=document.querySelector("#shop .car");if(!c)return;const n=c.children.length;i=(i+n)%n;c.scrollTo({left:i*c.clientWidth,behavior:"smooth"})}
+async function share(x){const url=location.origin+location.pathname+"#s-"+x.k,title=clean(x.n)+"・黃宇吃東西";
+ if(navigator.share){try{await navigator.share({title,url})}catch(_){}return}
+ try{await navigator.clipboard.writeText(url);const b=$("share");if(b){b.textContent="已複製連結";setTimeout(()=>{if($("share"))$("share").textContent="分享"},1800)}$("sr").textContent="已複製連結"}catch(_){prompt("複製這個連結：",url)}}
+document.addEventListener("click",e=>{
+ if(e.target.closest(".bar a"))navJump=true;
+ if(e.target.id==="share"&&curShop){share(curShop);return}
+ if(e.target.closest("#clrq")){st.q="";$("q").value="";render();return}
+ if(e.target.id==="fmore"){fx=!fx;drawFilters();$("fmore").focus();return}
+ const rmc=e.target.closest("[data-rm]");
+ if(rmc){const g=rmc.dataset.rm;if(g==="min")st.min=0;else st[g].delete(rmc.dataset.rv);drawFilters();render();const n=document.querySelector("#filters [data-rm]")||$("fmore");n.focus();return}
+ const fv=e.target.closest("[data-fav]");
+ if(fv){e.stopPropagation();toggleFav(+fv.dataset.fav);return}
+ const xb=e.target.closest("[data-xp]");
+ if(xb){const key=xb.dataset.xp,on=!exp[key],y0=xb.getBoundingClientRect().top;exp[key]=on;$("g-"+key).classList.toggle("on",on);xb.setAttribute("aria-expanded",on);xb.firstChild.textContent=on?"收起":`看全部 ${xb.dataset.n} 家`;if(!on)scrollBy(0,xb.getBoundingClientRect().top-y0);return}
+ if(e.target.id==="back"){if(fromHome){fromHome=false;history.back()}else location.hash="all";return}
+ const g=e.target.closest(".gnav");
+ if(g){const c=document.querySelector("#shop .car");galTo(Math.round(c.scrollLeft/c.clientWidth)+(+g.dataset.g));return}
+ const ti=e.target.closest("[data-ti]");
+ if(ti){galTo(+ti.dataset.ti);return}
+ const t=e.target.closest(".tile");
+ if(t){if(e.target.closest(".tl")&&(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey))return;e.preventDefault();openTile(t);return}
+ const sp=e.target.closest("[data-step]");
+ if(sp){step(+sp.dataset.step);return}
+ const j=e.target.closest("[data-jump]");
+ if(j){e.preventDefault();$("area-"+j.dataset.jump)?.scrollIntoView({behavior:"smooth",block:"start"});return}
+ const c=e.target.closest(".chip");
+ if(c&&(c.dataset.dg||c.dataset.dt||c.dataset.dmin)){if(c.dataset.dmin){const m=+c.dataset.dmin;dst.min=dst.min===m?0:m}else if(c.dataset.dt){dst[c.dataset.dt]=!dst[c.dataset.dt]}else{const S=dst[c.dataset.dg],v=c.dataset.dv;S.has(v)?S.delete(v):S.add(v)}drawPanel();return}
+ if(c){if(c.dataset.t){st[c.dataset.t]=!st[c.dataset.t]}else if(c.dataset.min){const m=+c.dataset.min;st.min=st.min===m?0:m}else{const s=st[c.dataset.g],v=c.dataset.v;s.has(v)?s.delete(v):s.add(v)}drawFilters();render();return}
+ if(e.target.closest("#fbtn")){const p=$("fpanel");p.hidden=!p.hidden;$("fbtn").setAttribute("aria-expanded",!p.hidden);drawPanel();return}
+ if(e.target.id==="fgo"){$("fpanel").hidden=true;$("fbtn").setAttribute("aria-expanded","false");drawPanel();draw();return}
+ if(e.target.id==="fclr"){["price","scene","type","area"].forEach(g=>dst[g].clear());dst.min=3;dst.open=true;dst.fav=false;drawPanel();return}
+ if(e.target.closest("#qbtn")){doSearch();return}
+ if(e.target.id==="clr"){st.price.clear();st.scene.clear();st.type.clear();st.area.clear();st.min=0;st.open=false;st.fav=false;st.q="";$("q").value="";drawFilters();render()}
+});
+document.addEventListener("scroll",e=>{const c=e.target;if(c.classList&&c.classList.contains("g")){const i=Math.round(c.scrollLeft/c.clientWidth);const gc=$("gc");if(gc)gc.textContent=`${i+1} / ${c.children.length}`;const gp=$("gcap");if(gp&&curShop){const t=capOf(curShop,i);gp.textContent=t;gp.hidden=!t}document.querySelectorAll("[data-ti]").forEach(b=>b.setAttribute("aria-current",+b.dataset.ti===i))}},true);
+document.addEventListener("keydown",e=>{
+
+ if(!$("shop").hidden&&(e.key==="ArrowLeft"||e.key==="ArrowRight")&&!/INPUT|SELECT/.test(e.target.tagName)){const c=document.querySelector("#shop .car");if(c){galTo(Math.round(c.scrollLeft/c.clientWidth)+(e.key==="ArrowRight"?1:-1))}}
+});
+$("filters").addEventListener("change",e=>{if(e.target.id==="sort"){st.sort=e.target.value;try{localStorage.setItem("hy-set",JSON.stringify({sort:st.sort}))}catch(_){}}render()});
+function doSearch(){st.q=$("q").value.trim();render();$("all").scrollIntoView({behavior:"smooth"})}
+$("q").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.isComposing){e.preventDefault();$("q").blur();doSearch()}});
+$("q").addEventListener("input",e=>{if(!e.target.value&&st.q){st.q="";render()}});
+let spin,cur;
+function draw(){
+ clearInterval(spin);
+ const pool=D.filter(dmatch);
+ if(!pool.length){$("sr").textContent="沒有符合條件的店";$("lot").innerHTML=`<div class="slip"><div class="nm">沒有符合條件的店</div><div class="k">${dst.open?"可能現在都關了或快打烊。":""}按「抽籤條件」放寬條件再抽一次。</div></div>`;return}
+ const pick=pool[Math.floor(Math.random()*pool.length)];cur=pick;
+ $("lot").innerHTML=`<div class="slip"><div><div class="k" id="lk">抽籤中…</div><div class="nm" id="ln" aria-hidden="true"></div><button type="button" class="pool" id="lp" hidden></button></div><div class="btns" id="lb"></div></div>`;
+ const done=()=>{clearInterval(spin);const ps=stat(pick),hr=ps&&ps.c?ps.t:today(pick);
+  $("lk").textContent=`${pick.a}・★ ${pick.r??"–"}・${hr}`;$("ln").textContent=clean(pick.n);$("ln").removeAttribute("aria-hidden");
+  const cd=[dst.open&&"現在有開",dst.fav&&"我的收藏",dst.min!==3&&(dst.min?(dst.min===5?"5 星":dst.min+" 星以上"):"不限星等"),...dst.price,...[...dst.scene,...dst.type,...dst.area].map(short)].filter(Boolean);
+  $("lp").hidden=false;$("lp").textContent=`從 ${pool.length} 家裡抽${cd.length?"："+(cd.length>4?cd.slice(0,4).join("、")+" 等":cd.join("、")):""}（改條件）`;
+  $("lb").innerHTML=`<a href="${esc(map(pick))}" target="_blank" rel="noopener">開地圖</a><button type="button" id="lsee">看這家</button><button type="button" id="lagain">再抽一次</button>`;
+  $("sr").textContent=`抽到：${clean(pick.n)}，${pick.a}，${pick.r!=null?pick.r+" 星":"還沒評分"}，${hr}`};
+ if(matchMedia("(prefers-reduced-motion: reduce)").matches)return done();
+ let n=0;spin=setInterval(()=>{$("ln").textContent=clean(pool[Math.floor(Math.random()*pool.length)].n);if(++n>14)done()},70);
+}
+$("draw").addEventListener("click",draw);
+$("lot").addEventListener("click",e=>{if(e.target.id==="lp"){if($("fpanel").hidden)$("fbtn").click();$("fpanel").scrollIntoView({block:"nearest"});return}if(e.target.id==="lagain")draw();if(e.target.id==="lsee"){ctx=null;go(cur.k)}});
+addEventListener("hashchange",route);
+let sw=null;
+document.addEventListener("touchstart",e=>{if($("shop").hidden||e.touches.length>1){sw=null;return}const t=e.touches[0];sw=(t.clientX<28||e.target.closest(".car,.row,.hs,.thumbs"))?null:{x:t.clientX,y:t.clientY,t:Date.now()}},{passive:true});
+document.addEventListener("touchend",e=>{if(!sw)return;const t=e.changedTouches[0],dx=t.clientX-sw.x,dy=Math.abs(t.clientY-sw.y);const ad=Math.abs(dx);if(ad>90&&dy<ad*.45&&Date.now()-sw.t<700){if(dx<0)step(1);else if(!step(-1))$("back")?.click()}sw=null},{passive:true});
+if(matchMedia("(hover:hover) and (pointer:fine)").matches&&!matchMedia("(prefers-reduced-motion: reduce)").matches){let hv=null,hc=null;const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const stopH=()=>{clearInterval(hv);if(hc){const c=hc.querySelector(".car");if(c)c.scrollTo({left:0})}hc=null};
+ document.addEventListener("mouseover",e=>{const t=e.target.closest(".tile");if(!t||t===hc)return;stopH();const c=t.querySelector(".car");wake(c);if(!c||c.children.length<2)return;hc=t;let i=0;
+  const nx=()=>{i=(i+1)%c.children.length;c.scrollTo({left:i*c.clientWidth,behavior:rm?"auto":"smooth"})};hv=setInterval(nx,1500)});
+ document.addEventListener("mouseout",e=>{if(hc&&!hc.contains(e.relatedTarget))stopH()})}
+document.addEventListener("touchstart",e=>{const c=e.target.closest&&e.target.closest(".tile .car");if(c)wake(c)},{passive:true,capture:true});
+document.addEventListener("scroll",e=>{if(e.target.classList&&e.target.classList.contains("car"))wake(e.target)},{passive:true,capture:true});
+{const R=document.documentElement,mq=matchMedia("(prefers-color-scheme: dark)");
+ const isDk=()=>R.dataset.theme?R.dataset.theme==="dark":mq.matches;
+ const sync=()=>{const d=isDk();R.classList.toggle("dk",d);const b=$("theme");b.setAttribute("aria-label",d?"切換淺色模式":"切換深色模式");b.title=d?"淺色模式":"深色模式"};
+ $("theme").onclick=()=>{R.dataset.theme=isDk()?"light":"dark";try{localStorage.setItem("theme",R.dataset.theme)}catch(_){}sync()};
+ mq.addEventListener("change",sync);sync()}
+drawPanel();drawTop();setTab(location.hash==="#browse"?"browse":"find");route();
+{const se=secEl(location.hash);if(se)requestAnimationFrame(()=>se.scrollIntoView())}
+$("draw").disabled=false;$("fbtn").disabled=false;$("draw").textContent="今天吃什麼？抽一支";
+addEventListener("scroll",fdt,{passive:true});fdt();
+$("fdraw").addEventListener("click",()=>{scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});$("draw").focus({preventScroll:true});draw()});
+setInterval(()=>{if($("shop").hidden&&!document.activeElement?.closest?.("#open,#best,#fav-sec"))drawTop()},60000);
+}).catch(showErr)}
+load();
+</script>
+<button id="fdraw" type="button" aria-label="抽籤：今天吃什麼">抽</button><button id="totop" type="button" aria-label="回到頂端">↑</button>
+<script>
+(()=>{const b=document.getElementById("totop");const f=()=>b.classList.toggle("on",scrollY>600);addEventListener("scroll",f,{passive:true});f();
+b.addEventListener("click",()=>{scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})})})();
+</script>
+</body>
+</html>
