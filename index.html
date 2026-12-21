@@ -317,7 +317,7 @@ const ai=a=>{const i=AR.findIndex(z=>z[0]===a);return i<0?AR.length:i};
 const ACM=Object.fromEntries(AJ.filter(a=>a&&a.n&&Number.isInteger(a.c)).map(a=>[a.n,a.c%10]));
 const ac=a=>"ar"+(a in ACM?ACM[a]:ai(a)%10);
 const CAMPUS=[["風雲樓","國立清華大學 風雲樓","ChIJ37UXmYk3aDQRoMmwvsNhKjY"],["水木","國立清華大學 水木餐廳","ChIJWdjyGww2aDQRNevyzv4kuXg"],["小吃部","國立清華大學 小吃部","ChIJ5zwU9As2aDQR-mrTEokhMa4"]];
-const map=x=>{const G="https://www.google.com/maps/search/?api=1&query=";
+const map=x=>{if(x.gm&&/^https:\/\/(maps\.app\.goo\.gl|goo\.gl\/maps|(www\.)?google\.[a-z.]+\/maps)/.test(x.gm))return x.gm;const G="https://www.google.com/maps/search/?api=1&query=";
  if(x.a==="清大學餐"){const c=CAMPUS.find(z=>(x.ad||"").includes(z[0]))||CAMPUS[2];return G+encodeURIComponent(c[1])+"&query_place_id="+c[2]}
  return G+encodeURIComponent(clean(x.n)+" "+x.ad.replace(/（.*?）/g,""))};
 const fmt=m=>{if(m!==1440)m%=1440;return String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0")};
